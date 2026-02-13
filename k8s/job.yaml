@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: vulnscanner-job
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: vulnscanner
+          image: your-registry/vulnscanner:latest
+          args:
+            - "--path"
+            - "/workspace"
+            - "--db"
+            - "postgres://vulnscanner:PASS@postgres:5432/vulnscanner_db"
+          volumeMounts:
+            - name: workspace
+              mountPath: /workspace
+      volumes:
+        - name: workspace
+          emptyDir: {}

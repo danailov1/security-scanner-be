@@ -1,0 +1,13 @@
+[package]
+name = "vulnstore_postgres"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+application = { path = "../../application" }
+domain = { path = "../../domain" }
+async-trait.workspace = true
+sqlx.workspace = true
+uuid.workspace = true

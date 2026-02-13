@@ -1,0 +1,12 @@
+[package]
+name = "http_client_reqwest"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+application = { path = "../../application" }
+async-trait.workspace = true
+reqwest.workspace = true
+tokio.workspace = true

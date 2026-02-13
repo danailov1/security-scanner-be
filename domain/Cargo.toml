@@ -1,0 +1,19 @@
+[package]
+name = "domain"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+# Intentionally empty. Uses only core/alloc/std.
+
+[features]
+default = []
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "static_analyzer"
+harness = false

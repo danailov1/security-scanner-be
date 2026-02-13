@@ -1,0 +1,11 @@
+[package]
+name = "clock_system"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+application = { path = "../../application" }
+domain = { path = "../../domain" }
+chrono.workspace = true

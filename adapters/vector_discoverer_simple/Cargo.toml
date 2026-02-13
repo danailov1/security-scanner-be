@@ -1,0 +1,13 @@
+[package]
+name = "vector_discoverer_simple"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+application = { path = "../../application" }
+async-trait.workspace = true
+reqwest.workspace = true
+scraper.workspace = true
+tokio.workspace = true

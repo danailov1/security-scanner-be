@@ -1,0 +1,28 @@
+[package]
+name = "application"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+domain = { path = "../domain" }
+async-trait.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+clock_system = { path = "../adapters/clock_system" }
+dynamic_store_postgres = { path = "../adapters/dynamic_store_postgres" }
+eventstore_postgres = { path = "../adapters/eventstore_postgres" }
+file_processor_tokio = { path = "../adapters/file_processor_tokio" }
+filesystem = { path = "../adapters/filesystem" }
+http_client_reqwest = { path = "../adapters/http_client_reqwest" }
+id_generator_uuid = { path = "../adapters/id_generator_uuid" }
+parser_treesitter_js = { path = "../adapters/parser_treesitter_js" }
+vulnstore_postgres = { path = "../adapters/vulnstore_postgres" }
+sqlx.workspace = true
+testcontainers = "0.15"
+wiremock = "0.6"

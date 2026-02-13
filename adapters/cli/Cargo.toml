@@ -1,0 +1,27 @@
+[package]
+name = "cli"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+application = { path = "../../application" }
+domain = { path = "../../domain" }
+clock_system = { path = "../clock_system" }
+id_generator_uuid = { path = "../id_generator_uuid" }
+filesystem = { path = "../filesystem" }
+parser_treesitter_js = { path = "../parser_treesitter_js" }
+vulnstore_postgres = { path = "../vulnstore_postgres" }
+eventstore_postgres = { path = "../eventstore_postgres" }
+dynamic_store_postgres = { path = "../dynamic_store_postgres" }
+http_client_reqwest = { path = "../http_client_reqwest" }
+vector_discoverer_simple = { path = "../vector_discoverer_simple" }
+report_html_tera = { path = "../report_html_tera" }
+file_processor_tokio = { path = "../file_processor_tokio" }
+headless_browser_cdp = { path = "../headless_browser_cdp" }
+logging_tracing = { path = "../logging_tracing" }
+clap.workspace = true
+tokio.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
